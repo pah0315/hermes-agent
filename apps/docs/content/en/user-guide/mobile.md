@@ -220,6 +220,7 @@ No. Previews are end-to-end encrypted on your agent and decrypted only on your p
 
 ### Need help?
 
-- **Account, billing, or technical support:** Email `support@nousresearch.com` from the email on your Nous account (or include the email shown in the bottom-left of [portal.nousresearch.com](https://portal.nousresearch.com)).
+- **Setup questions & community support:** Join the [Nous Research Discord](https://discord.gg/NousResearch) for general troubleshooting and self-hosted setup help (avoid sharing account or billing details in public channels).
+- **Account, billing, or private support:** Email `support@nousresearch.com` from the email on your Nous account (or include the email shown in the bottom-left of [portal.nousresearch.com](https://portal.nousresearch.com)).
 - **Privacy requests:** Email `privacy@nousresearch.com`.
 
